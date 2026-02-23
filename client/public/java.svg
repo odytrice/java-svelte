@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="a" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f89820"/>
+      <stop offset="100%" stop-color="#e76f00"/>
+    </linearGradient>
+  </defs>
+  <!-- Simplified Java coffee cup -->
+  <g transform="translate(48, 20) scale(0.625)">
+    <!-- Steam lines -->
+    <path d="M95 10 Q105 30 90 50 Q75 70 85 90" fill="none" stroke="url(#a)" stroke-width="8" stroke-linecap="round"/>
+    <path d="M135 0 Q145 20 130 40 Q115 60 125 80" fill="none" stroke="url(#a)" stroke-width="8" stroke-linecap="round"/>
+    <path d="M175 10 Q185 30 170 50 Q155 70 165 90" fill="none" stroke="url(#a)" stroke-width="8" stroke-linecap="round"/>
+    <!-- Cup body -->
+    <rect x="50" y="110" width="160" height="120" rx="10" fill="url(#a)"/>
+    <!-- Cup handle -->
+    <path d="M210 140 Q260 140 260 170 Q260 200 210 200" fill="none" stroke="url(#a)" stroke-width="16" stroke-linecap="round"/>
+    <!-- Saucer -->
+    <ellipse cx="130" cy="250" rx="120" ry="20" fill="url(#a)"/>
+    <!-- Cup rim highlight -->
+    <rect x="60" y="110" width="140" height="15" rx="5" fill="rgba(255,255,255,0.3)"/>
+  </g>
+</svg>
